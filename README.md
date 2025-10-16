@@ -1,7 +1,6 @@
-`README.md` includes **direct instructions for setting up Databricks Community Edition**, creating the schema and tables, and seeding them with some sample data. This will make your project fully reproducible for anyone who clones it.
+README.md includes direct instructions for setting up Databricks Community Edition, creating the schema and tables, and seeding them with some sample data. This will make your project fully reproducible for anyone who clones it.---
 
----
-
+```markdown
 # 📘 Customer Inventory Management App
 
 A full‑stack **data + API + UI project** built on **Databricks Community Edition** with a layered Python architecture and a modern **Streamlit** presentation layer.  
@@ -173,8 +172,7 @@ flowchart TD
 
     S5 -->|Geocode| A3
     Entities --> DB
-
-
+```
 
 ---
 
@@ -186,10 +184,6 @@ flowchart TD
 - **Flow**: User interacts with UI → calls Services → maps to Entities → executes SQL on Databricks → optional geocoding → results visualized in UI.  
 
 ---
-
-👉 This diagram will render automatically on GitHub since it supports Mermaid.  
-
-Would you like me to also create a **second diagram** showing the **data flow for a single customer request** (e.g., “Create Customer” → Service → Databricks → UI update → Map)? That would complement the architecture overview nicely.
 
 ## 🌟 Features
 
@@ -207,4 +201,6 @@ streamlit run Presentation/app.py
 ```
 
 ---
+```
 
+---

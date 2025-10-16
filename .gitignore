@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+*.sqlite*
+*.db
+
+# Streamlit cache
+.streamlit/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
